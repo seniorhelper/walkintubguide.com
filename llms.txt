@@ -18,6 +18,9 @@ Facts for 80 models come from maker documents, checked December 22, 2026. 'Not p
 - [Privacy | Walk-In Tub Guide](https://walkintubguide.com/privacy/): What walkintubguide.com collects, what it does not, and how to have your information deleted.
 - [Accessibility | Walk-In Tub Guide](https://walkintubguide.com/accessibility/): How walkintubguide.com is built for easier reading and use, and how to get help if something does not work for you.
 - [Paying for a Walk-In Tub: Budget, Medicare, VA, Loans](https://walkintubguide.com/ways-to-pay/): What walk-in tubs cost to buy, a worksheet for the whole job, what Medicare, VA and USDA really say, and a payment calculator. Official sources linked.
+- [Walk-In Tub Warranty Comparison: 5 Makers, Line by Line](https://walkintubguide.com/warranty-comparison/): Shell, door seal, motors, labor, owner and installer rules for five makers, with unconfirmed terms marked.
+- [Walk-In Tub Seat Height and Width: 50 Models Compared](https://walkintubguide.com/seat-size-comparison/): Every published seat width, height and depth, plus a chair test.
+- [How Many Gallons Does a Walk-In Tub Hold? 55 Models](https://walkintubguide.com/gallons-by-model/): Published capacity by model, water weight, drain time, and a hot water calculator.
 
 ## Data
 - [Model facts as JSON](https://walkintubguide.com/assets/tubs.json)
