@@ -1,0 +1,26 @@
+# Walk-In Tub Guide
+
+> Walk-in tub comparison tool and buying guide. Owned by Aging Safely Baths & More, LLC, a seller of the five brands listed (Ella's Bubbles, Hydro Dimensions, Meditub, ANZZI, Rane by Bestbath). It is not an independent review site and does not rank or rate brands.
+
+Facts for 80 models come from maker documents, checked December 22, 2026. 'Not published' means no maker document we opened states it.
+
+## Pages
+- [Walk-In Tub Guide: Compare Sizes, Doors, Features, Prices](https://walkintubguide.com/): Compare 80 walk-in tubs side by side: size, door style, step-in height, jets, warranty and supply-only price. Run by a seller, and we say so.
+- [Compare Walk-In Tubs Side by Side (Any Brand)](https://walkintubguide.com/compare/): Put up to four walk-in tubs side by side, write in any brand, see only the differences, then print or email it. Unknown facts are marked, never guessed.
+- [Walk-In Tub Finder: Which Tubs Fit Your Bathroom?](https://walkintubguide.com/finder/): Enter your space, the step you can manage, seat and jet preferences and budget. See which of 80 walk-in tubs match, and which facts to ask about.
+- [Walk-In Tub Brands Compared: 5 Makers, One Chart](https://walkintubguide.com/brands/): Ella's Bubbles, Hydro Dimensions, Meditub, ANZZI and Rane in one chart: sizes, doors, jets, IAPMO listing, made in USA, two-person models and price.
+- [Walk-In Tub Doors and Step-In Heights, Compared](https://walkintubguide.com/entry-and-step-height/): Inward, outward, lift-up and front-entry walk-in tub doors: who each one suits, what to watch for, and the step-in heights makers actually publish.
+- [Walk-In Tub: Supply Only or Installed? Side by Side](https://walkintubguide.com/supply-only-or-installed/): Buy the walk-in tub alone and hire your own trades, or have the whole job done. See both sides line by line, then answer six questions to see your lean.
+- [How to Measure for a Walk-In Tub (Printable Sheet)](https://walkintubguide.com/measure-your-bathroom/): Measure the alcove, doorway, path and water heater before you shop. Printable walk-in tub measuring sheet, plus how many models fit common spaces.
+- [20 Questions to Ask Before Buying a Walk-In Tub](https://walkintubguide.com/questions-to-ask/): Print this one-page list before a walk-in tub salesperson visits: the tub, the price, the installer and the warranty. Use it on every seller, including us.
+- [Contact Walk-In Tub Guide | Aging Safely Baths](https://walkintubguide.com/contact/): Ask a question about a walk-in tub, get a supply-only price or request a written installation quote. Call 1-888-779-2284 or send the form.
+- [Who Runs Walk-In Tub Guide and How We Compare](https://walkintubguide.com/about/): This site is owned by Aging Safely Baths & More, LLC, which sells the five brands listed. Here is how we check facts and what we don't claim.
+- [Privacy | Walk-In Tub Guide](https://walkintubguide.com/privacy/): What walkintubguide.com collects, what it does not, and how to have your information deleted.
+- [Accessibility | Walk-In Tub Guide](https://walkintubguide.com/accessibility/): How walkintubguide.com is built for easier reading and use, and how to get help if something does not work for you.
+- [Paying for a Walk-In Tub: Budget, Medicare, VA, Loans](https://walkintubguide.com/ways-to-pay/): What walk-in tubs cost to buy, a worksheet for the whole job, what Medicare, VA and USDA really say, and a payment calculator. Official sources linked.
+
+## Data
+- [Model facts as JSON](https://walkintubguide.com/assets/tubs.json)
+
+## Contact
+- Phone 1-888-779-2284, open 7 days, 7am to 8pm Mountain
